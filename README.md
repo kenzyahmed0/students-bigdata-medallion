@@ -25,7 +25,8 @@ bigdataproject/
 ├── compose.yaml          # Docker services (HDFS, Spark, Jupyter, MongoDB, ...)
 ├── mongo_seed.js         # Inserts sample data into MongoDB
 ├── hive_tables.sql       # Hive schemas and external tables
-├── notebook.ipynb        # PySpark pipeline (rename to your notebook file)
+├── app.ipynb             # PySpark pipeline
+├── .env.example          # MySQL passwords used by compose.yaml
 ├── images/               # Screenshots used in this README
 └── README.md
 ```
@@ -51,6 +52,8 @@ MongoDB database `school_db` with three collections:
 ## How to Run
 
 ### 1. Start the containers
+
+Copy `.env.example` to `.env` and set your own passwords, then:
 
 ```powershell
 docker compose up -d
@@ -140,8 +143,6 @@ Data read from MongoDB:
 Gold tables:
 
 ![Gold output](images/06_notebook_gold.png)
-
-### 5. DBeaver
 
 ### 5. DBeaver — Gold Table Output
 

@@ -1,3 +1,5 @@
+name: bigdataproject
+
 services:
   # ---------- Spark Master ----------
   spark:
@@ -73,7 +75,7 @@ services:
       - namenode
 
 
-   mysql:
+  mysql:
     image: mysql:8.0.29
     container_name: mysql_db
     restart: unless-stopped
